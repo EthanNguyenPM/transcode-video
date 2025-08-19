@@ -1,0 +1,48 @@
+# Node modules
+**/node_modules/
+
+# Logs
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+
+# Build output
+**/dist/
+**/build/
+**/coverage/
+**/.next/
+**/.nuxt/
+**/.parcel-cache/
+**/.cache/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment files
+.env
+.env.* 
+*.local
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Miscellaneous
+*.log
+*.tmp
+*.swp
+
+# Optional: Ignore macOS/iCloud folders
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
